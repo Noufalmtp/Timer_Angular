@@ -1,0 +1,12 @@
+<div class="timer-container">
+  <h1>Customized Timer</h1>
+  <div class="timer-display" (click)="togglePauseResume()">
+    {{ (seconds$ | async) ?? 0 }}
+  </div>
+
+  <div class="button-group">
+    <button class="btn start" (click)="start()" [disabled]="!startEnabled">Start</button>
+    <button class="btn stop" (click)="stop()" [disabled]="!stopEnabled">Stop</button>
+    <button class="btn reset" (click)="reset()" [disabled]="!resetEnabled">Reset</button>
+  </div>
+</div>
